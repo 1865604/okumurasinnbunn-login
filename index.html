@@ -1,22 +1,19 @@
 <!DOCTYPE html>
 <html>
-<body style="text-align:center;margin-top:50px;">
+<body style="text-align:center;margin-top:50px;font-family:sans-serif;">
 
+<!-- ロゴ -->
+<img src="ここにロゴURL入れる" width="200" style="margin-bottom:20px;">
+
+<!-- タイトル -->
 <h2>パスワード入力</h2>
+
+<!-- 入力 -->
 <input type="password" id="pw">
 <button onclick="check()">OK</button>
+
+<!-- メッセージ -->
 <p id="msg" style="color:red;"></p>
 
 <script>
-function check(){
-  var pw=document.getElementById("pw").value;
-  if(pw==="Goukakutama5"){
-    location="https://sites.google.com/view/wwwokumuranews-com/%E3%83%9B%E3%83%BC%E3%83%A0";
-  }else{
-    document.getElementById("msg").innerText="パスワードが間違っています";
-  }
-}
-</script>
-
-</body>
-</html>
+function
