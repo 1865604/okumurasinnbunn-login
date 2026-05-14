@@ -3,7 +3,7 @@
 <body style="text-align:center;margin-top:50px;font-family:sans-serif;">
 
 <!-- ロゴ -->
-<img src="ここにロゴURL入れる" width="200" style="margin-bottom:20px;">
+<img src="https://i.ibb.co/W4PmdmrZ/Preview-png.jpg" width="200" style="margin-bottom:20px;">
 
 <!-- タイトル -->
 <h2>パスワード入力</h2>
@@ -16,4 +16,16 @@
 <p id="msg" style="color:red;"></p>
 
 <script>
-function
+function check(){
+  var pw=document.getElementById("pw").value;
+
+  if(pw==="5678"){
+    location="https://sites.google.com/view/wwwokumuranews-com/%E3%83%9B%E3%83%BC%E3%83%A0";
+  }else{
+    document.getElementById("msg").innerText="違うよ";
+  }
+}
+</script>
+
+</body>
+</html>
